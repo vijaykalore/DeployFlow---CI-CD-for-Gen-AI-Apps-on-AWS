@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Pytest
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
+Dockerfile.*.tmp
+
+# Node (if any UI in future)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
